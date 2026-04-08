@@ -1,0 +1,51 @@
+VENDOR ONBOARDING PROCESS
+Document ID: BPD-2024-031
+Department: Procurement
+Last Review: 2025-01-20
+
+PURPOSE:
+This document outlines the end-to-end process for onboarding new vendors
+into our procurement system. Average completion time: 10-15 business days.
+
+STEP 1 - REQUEST (Day 1)
+The requesting team submits a Vendor Request Form in ServiceNow.
+Required fields: company name, contact info, product/service category,
+estimated annual spend, and business justification.
+Approval: Department manager must approve before proceeding.
+
+STEP 2 - COMPLIANCE REVIEW (Days 2-5)
+The compliance team performs the following checks:
+- Business registration verification
+- Tax ID validation (W-9 for US, W-8BEN for international)
+- Insurance certificate review (minimum $1M general liability)
+- Sanctions screening (OFAC, EU sanctions list)
+- For vendors with >$50K annual spend: Dun & Bradstreet financial health check
+
+STEP 3 - LEGAL REVIEW (Days 3-7, parallel with Step 2)
+Legal reviews and negotiates the contract.
+- Standard terms (template NDA + MSA): pre-approved, 1-2 days
+- Custom terms: requires VP Legal sign-off, 3-5 days
+- Data processing agreements: required if vendor handles PII
+
+STEP 4 - FINANCE SETUP (Days 8-10)
+Finance creates the vendor record in SAP:
+- Assigns vendor code (format: V-XXXXX)
+- Sets payment terms (Net 30 default, Net 60 for >$100K contracts)
+- Configures bank details for ACH/wire transfer
+- Sets up purchase order workflow
+
+STEP 5 - ACTIVATION (Days 10-12)
+Procurement activates the vendor:
+- Adds to purchasing portal
+- Notifies requesting team
+- Schedules kickoff call with vendor
+- Creates vendor in spend analytics dashboard
+
+ESCALATION POLICY:
+If any step exceeds 5 business days, it auto-escalates to department head.
+If total process exceeds 20 business days, CPO is notified.
+
+EXCEPTIONS:
+- Emergency vendors (critical supply chain disruption): 48-hour fast track
+- Government contracts: additional GSA compliance review (adds 5-7 days)
+- Sole-source vendors: requires VP Procurement justification memo
